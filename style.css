@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
 
 * {
@@ -12,8 +13,8 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #daa85a;
-    color: #362307;
+    background-color: #8EA7E9;
+    color: #15152B;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
 }
@@ -24,15 +25,17 @@ footer p {
     margin: 4px 0;
 }
 
+/* Sidebar */
+
 aside {
     position: fixed;
     top: 0;
     left: 0;
     width: 150px;
     height: 100vh;
-    background: #362307;
-    color: #eedbb8;
-    border-right: 4px solid #eedbb8;
+    background: #5B4B8A;
+    color: #15152B;
+    border-right: 4px solid #252044;
     padding: 24px 14px;
     text-align: left;
 }
@@ -45,15 +48,17 @@ aside a {
     display: block;
     margin-top: 6px;
     padding: 6px 8px;
-    color: #eedbb8;
+    color: #252044;
     font-weight: bold;
     text-decoration: none;
 }
 
 aside a:hover {
-    background: #eedbb8;
+    background: #5B4B8A;
     color: #362307;
 }
+
+/* Desk */
 
 main {
     position: relative;
@@ -74,6 +79,8 @@ section {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
 
+/* Notebook */
+
 .notebook {
     width: 170px;
     height: 205px;
@@ -82,7 +89,9 @@ section {
     background-color: #fff0c2;
     border-left: 6px solid #976123;
     transform: rotate(-3deg);
-    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+    box-shadow:
+        inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
+        0 6px 14px rgba(0, 0, 0, 0.4);
 }
 
 .notebook h2 {
@@ -96,7 +105,7 @@ section {
     line-height: 24px;
 }
 
-/* Drawers */
+/* General drawers */
 
 .drawer {
     position: absolute;
@@ -111,15 +120,15 @@ section {
 /* Top drawer */
 
 #top-drawer {
-    top: -24px;
+    top: -50px;
     left: 80px;
     width: 300px;
-    height: 185px;
+    height: 350px;
     padding-top: 30px;
 }
 
 #top-drawer:hover {
-    transform: translateY(-135px);
+    transform: translateY(-275px);
 }
 
 /* Left drawer */
@@ -135,6 +144,35 @@ section {
 
 #left-drawer:hover {
     transform: translateX(-165px);
+}
+
+/* Right drawer */
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+}
+
+/* Bottom drawer */
+
+#bottom-drawer {
+    bottom: -50px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
 }
 
 /* Drawer cards */
